@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+  --bg-page: #F4F7F9;
+  --header-bg: #003366;
+  --accent-saffron: #FF9933;
+  --accent-green: #128807;
+  --primary-blue: #003366;
+  --secondary-blue: #1A5FA4;
+  --text-main: #2D3748;
+  --text-muted: #718096;
+  --card-bg: #FFFFFF;
+  --border-color: #E2E8F0;
+  --font-main: 'Roboto', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: var(--font-main);
+  line-height: 1.6;
+}
+
+/* Official Header Bar */
+.gov-top-bar {
+  background: linear-gradient(to right, #FF9933 33%, #FFFFFF 33%, #FFFFFF 66%, #128807 66%);
+  height: 6px;
+  width: 100%;
+}
+
+.gov-header {
+  background-color: white;
+  border-bottom: 3px solid var(--primary-blue);
+  padding: 1rem 0;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Typography */
+h1, h2, h3 {
+  color: var(--primary-blue);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+/* Cards - Paper/Document style */
+.gov-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-top: 3px solid var(--primary-blue);
+  border-radius: 4px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+
+/* Buttons - Formal style */
+.btn-gov {
+  background-color: var(--primary-blue);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  transition: background-color 0.2s;
+}
+
+.btn-gov:hover {
+  background-color: var(--secondary-blue);
+}
+
+.btn-secondary {
+  background-color: white;
+  color: var(--primary-blue);
+  border: 1px solid var(--primary-blue);
+}
+
+/* Badges */
+.badge-formal {
+  display: inline-flex;
+  padding: 0.2rem 0.6rem;
+  border-radius: 2px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  background-color: #EDF2F7;
+  color: #4A5568;
+}
+
+.badge-verified {
+  background-color: #C6F6D5;
+  color: #22543D;
+  border: 1px solid #9AE6B4;
+}
+
+/* Layout Utilities */
+.flex { display: flex; align-items: center; gap: 1rem; }
+.space-between { justify-content: space-between; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Formal QR Area */
+.qr-container {
+  background: white;
+  border: 1px dashed #CBD5E0;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Footer Section */
+.gov-footer {
+  background-color: var(--primary-blue);
+  color: white;
+  padding: 3rem 0;
+  margin-top: 4rem;
+}
+
+.gov-footer p {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+.input-gov {
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+.input-gov:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 2px rgba(0, 51, 102, 0.1);
+}
